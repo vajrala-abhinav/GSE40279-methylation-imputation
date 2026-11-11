@@ -1,0 +1,43 @@
+dataset:
+  accession: GSE40279
+  outcome_metadata:
+    - age
+  methylation_value: beta
+
+splits:
+  train: 0.70
+  validation: 0.15
+  test: 0.15
+  stratify_age_if_feasible: true
+  seed: null
+
+feature_ranking:
+  method: training_variance
+  nested: true
+  scales:
+    - 1000
+    - 5000
+    - 10000
+    - 25000
+    - 50000
+    - 100000
+    - 50_percent
+    - full
+
+masking:
+  preliminary_rate: 0.20
+  seeds: []
+
+fixed_target_analysis:
+  primary_target_count: 1000
+  secondary_target_count: 5000
+
+metrics:
+  - rmse
+  - mae
+  - bias
+  - featurewise_r2
+  - percent_positive_r2
+  - subjectwise_rmse
+
+final_test_locked: true

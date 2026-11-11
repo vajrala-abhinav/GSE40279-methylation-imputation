@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Large/private data
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+!data/README.md
+
+# Generated masks may be large; track only if intentionally small
+data/masks/*.npy
+data/masks/*.npz
+
+# Generated model/results artifacts
+results/models/*
+results/preanalysis/*
+!results/models/.gitkeep
+!results/preanalysis/.gitkeep
