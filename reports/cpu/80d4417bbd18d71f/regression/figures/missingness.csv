@@ -1,0 +1,9 @@
+rate,series,plotted_rmse
+0.1,Group-excluded PC ridge,0.1484091252450098
+0.2,Group-excluded PC ridge,0.14856867501398519
+0.25,Group-excluded PC ridge,0.14862800322331954
+0.5,Group-excluded PC ridge,0.1503370820523555
+0.1,Matched mean,0.15793535862668137
+0.2,Matched mean,0.15778961180963103
+0.25,Matched mean,0.1576411384572477
+0.5,Matched mean,0.15751226913289157

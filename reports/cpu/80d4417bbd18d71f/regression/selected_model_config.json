@@ -1,0 +1,126 @@
+{
+  "configurations": {
+    "controlled75k": {
+      "context": "top75k",
+      "min_rmse": 0.14761980501613536,
+      "one_se_capped_indifference": true,
+      "params": {
+        "alpha": 0.1,
+        "dimensions": 50
+      },
+      "rmse": 0.14762866100872868
+    },
+    "optimized": {
+      "context": "top10k",
+      "min_rmse": 0.14748056695624231,
+      "one_se_capped_indifference": true,
+      "params": {
+        "alpha": 0.01,
+        "dimensions": 50
+      },
+      "rmse": 0.14748056695624231
+    }
+  },
+  "description": "Targets are partitioned into four interleaved groups by training rank. A training PCA basis compresses the predictor space. The entire outcome group is removed from that group's predictor scores in training and inference. Training score scales normalize the per-subject ridge penalty.",
+  "masks": {
+    "primary_rate": 0.2,
+    "rates": [
+      0.1,
+      0.2,
+      0.25,
+      0.5
+    ],
+    "seeds": [
+      40279,
+      40280,
+      40281,
+      40282,
+      40283
+    ]
+  },
+  "method": "regression",
+  "prediction_clipping": [
+    0,
+    1
+  ],
+  "settings": {
+    "age_quantiles": 5,
+    "bootstrap_repetitions": 1000,
+    "confirm_folds": 5,
+    "fold_mask_seed": 81740279,
+    "fold_seed": 61740279,
+    "max_indifference_fraction": 0.0025,
+    "paired_bootstrap_seed": 123415,
+    "screen": {
+      "knn": {
+        "dimensions": 20,
+        "k": 10,
+        "metric": "euclidean",
+        "representation": "pca",
+        "weighting": "distance"
+      },
+      "mean": {},
+      "regression": {
+        "alpha": 0.1,
+        "dimensions": 20
+      },
+      "svd": {
+        "alpha": 0.03,
+        "rank": 20
+      }
+    },
+    "screen_folds": 3,
+    "threads": 4,
+    "tuning": {
+      "knn": {
+        "k": [
+          3,
+          5,
+          10,
+          20,
+          40
+        ],
+        "pca_dimensions": [
+          10,
+          20,
+          50
+        ],
+        "pca_metrics": [
+          "euclidean",
+          "cosine"
+        ],
+        "weights": [
+          "uniform",
+          "distance"
+        ]
+      },
+      "regression": {
+        "alphas": [
+          0.01,
+          0.1,
+          1.0
+        ],
+        "dimensions": [
+          10,
+          20,
+          50
+        ]
+      },
+      "svd": {
+        "alphas": [
+          0.001,
+          0.03,
+          0.3
+        ],
+        "ranks": [
+          5,
+          10,
+          20,
+          50,
+          100
+        ]
+      }
+    }
+  },
+  "target_panel": "top10k, selected within fold for CV and from all training for validation"
+}

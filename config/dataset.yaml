@@ -1,0 +1,29 @@
+schema_version: 1
+accession: GSE40279
+data_root: ../GSE40279-data
+sources:
+  accession_url: https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE40279
+  supplement_index: https://ftp.ncbi.nlm.nih.gov/geo/series/GSE40nnn/GSE40279/suppl/
+  metadata_url: https://ftp.ncbi.nlm.nih.gov/geo/series/GSE40nnn/GSE40279/matrix/GSE40279_series_matrix.txt.gz
+  beta_url: https://ftp.ncbi.nlm.nih.gov/geo/series/GSE40nnn/GSE40279/suppl/GSE40279_average_beta.txt.gz
+matrix:
+  invalid_beta: error
+split:
+  seed: 40279
+  fractions: [0.70, 0.15, 0.15]
+  age_quantiles: 5
+qc:
+  maximum_missing_fraction: 0.05
+  minimum_observed: 30
+  minimum_sample_variance: 1.0e-8
+features:
+  small_count: 10000
+  common_count: 75000
+  fraction: 0.50
+masks:
+  seeds: [40279, 40280, 40281, 40282, 40283]
+  rates: [0.10, 0.20, 0.25, 0.50]
+  primary_rate: 0.20
+controls:
+  train_seed: 94279
+  validation_seed: 94280

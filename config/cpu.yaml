@@ -1,0 +1,26 @@
+fold_seed: 61740279
+fold_mask_seed: 81740279
+screen_folds: 3
+confirm_folds: 5
+age_quantiles: 5
+paired_bootstrap_seed: 123415
+bootstrap_repetitions: 1000
+max_indifference_fraction: 0.0025
+threads: 4
+screen:
+  mean: {}
+  knn: {representation: pca, k: 10, dimensions: 20, metric: euclidean, weighting: distance}
+  svd: {rank: 20, alpha: 0.03}
+  regression: {dimensions: 20, alpha: 0.1}
+tuning:
+  knn:
+    k: [3, 5, 10, 20, 40]
+    pca_dimensions: [10, 20, 50]
+    pca_metrics: [euclidean, cosine]
+    weights: [uniform, distance]
+  svd:
+    ranks: [5, 10, 20, 50, 100]
+    alphas: [0.001, 0.03, 0.3]
+  regression:
+    dimensions: [10, 20, 50]
+    alphas: [0.01, 0.1, 1.0]

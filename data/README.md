@@ -1,16 +1,3 @@
-# Data layout
+# External data
 
-Do not commit the full GSE40279 methylation matrix to Git.
-
-Expected local files may include:
-
-- `raw/` — untouched source files
-- `processed/` — cleaned master methylation matrix and subject metadata
-- `feature_sets/` — frozen ordered CpG ID lists for nested feature scales
-- `masks/` — frozen artificial-missingness masks
-
-Recommended metadata columns:
-
-`sample_id, age, split`
-
-Keep age separate from the CpG predictor matrix.
+The dataset setup command writes all real data and generated artifacts to `../GSE40279-data`, or the external directory selected by `METHYLATION_DATA_ROOT`. The empty directories here are legacy placeholders. See the [setup instructions](../README.md).

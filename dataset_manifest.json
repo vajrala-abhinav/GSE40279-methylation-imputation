@@ -1,0 +1,134 @@
+{
+  "schema_version": 1,
+  "accession": "GSE40279",
+  "accession_url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE40279",
+  "configuration": "config/dataset.yaml",
+  "entry_point": "scripts/setup_dataset.py",
+  "default_external_root": "../GSE40279-data",
+  "root_override": "METHYLATION_DATA_ROOT",
+  "generated_manifest": "dataset_manifest.json relative to the external root",
+  "source_status": "Official downloads and full dataset preparation verified on 2026-11-28.",
+  "generated_manifest_includes": [
+    "source URLs, original byte sizes and SHA-256 hashes",
+    "matrix inspection and sample identity decisions",
+    "frozen configuration and software versions",
+    "split sizes and stratification strategy",
+    "eligible CpG and feature counts",
+    "validation mask settings and control checks",
+    "content hashes and sizes for all generated artifacts"
+  ],
+  "verified_run": {
+    "sources": {
+      "beta": {
+        "bytes": 1223258643,
+        "path": "raw/GSE40279_average_beta.txt.gz",
+        "sha256": "d980065c653381ce29b5bfa54f462a1dd99853bb3796cccd0ec15d78043eb953",
+        "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE40nnn/GSE40279/suppl/GSE40279_average_beta.txt.gz"
+      },
+      "metadata": {
+        "bytes": 1237679628,
+        "path": "raw/GSE40279_series_matrix.txt.gz",
+        "sha256": "1f6ef8b5ce08f9a5f1c09b047b36d1f3342757b6e8e19dce0398581bb76807eb",
+        "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE40nnn/GSE40279/matrix/GSE40279_series_matrix.txt.gz"
+      }
+    },
+    "software": {
+      "PyYAML": "6.0.2",
+      "matplotlib": "3.10.3",
+      "numpy": "2.2.6",
+      "pandas": "2.2.3",
+      "pyarrow": "20.0.0",
+      "python": "3.12.14",
+      "scikit-learn": "1.6.1",
+      "scipy": "1.15.3"
+    },
+    "master": {
+      "data_rows": 473034,
+      "delimiter": "tab",
+      "dtype": "float32",
+      "first_probe_id": "cg13869341",
+      "id_header": "ID_REF",
+      "invalid_beta_cells": 0,
+      "invalid_beta_policy": "error",
+      "natural_missing_cells": 0,
+      "orientation": "samples by probes",
+      "probes": 473034,
+      "sample_columns": 656,
+      "samples": 656,
+      "subject_identity": "GEO sample accession used as subject key; no explicit donor identifier"
+    },
+    "splits": {
+      "counts": {
+        "test": 98,
+        "train": 459,
+        "validation": 99
+      },
+      "strategy": "age-quantile (5 bins) and sex"
+    },
+    "features": {
+      "eligible_cpgs": 470043,
+      "feature_sizes": {
+        "full": 470043,
+        "top10k": 10000,
+        "top50pct": 235021,
+        "top75k": 75000
+      }
+    },
+    "masks": {
+      "count": 40,
+      "split": "validation"
+    },
+    "raw_bytes": 2460938271,
+    "artifact_bytes": 1364599417,
+    "generated_manifest": {
+      "bytes": 23984,
+      "sha256": "096a5590f25ccafa10ffd266e09cb5e06535cc58e4b35f4d71bfad5fbccb88d6"
+    },
+    "frozen_artifacts": {
+      "processed/methylation.npy": {
+        "bytes": 1241241344,
+        "sha256": "c46bac37c9e3a4cdff706273a09d61ddfcefa82cbb014d5adff6c2d23bdb182b"
+      },
+      "processed/sample_ids.txt": {
+        "bytes": 6560,
+        "sha256": "de6cb0640cf93baf5a91491d5a9f62f0cd5b0de687b91cf11c36ce917915464b"
+      },
+      "processed/probe_ids.txt": {
+        "bytes": 5214669,
+        "sha256": "6843b65dbbea6be74717344d1f2034ec6f3e1c0ae0148ac0148997bcebc431a0"
+      },
+      "metadata/splits.csv": {
+        "bytes": 34053,
+        "sha256": "af68400787326cb427cb63e0054bf65cf60bfe96b4c780bf27edd7864dfbe72b"
+      },
+      "features/training_ranking.csv": {
+        "bytes": 31542157,
+        "sha256": "fba1b0a753f82102f40cbcf9e35a3fe2407a70c547ae3036dbb5cd9d6e94f407"
+      },
+      "features/definitions.json": {
+        "bytes": 397,
+        "sha256": "3de96441f54dd7da1e0750ded2f62bfd140915e69455594d0df54885675045d9"
+      },
+      "features/top10k.txt": {
+        "bytes": 110000,
+        "sha256": "420b6124f44b035ff1fd16709211f0b8c2ef49beb5709e56e818c2848ee7d4d7"
+      },
+      "features/top75k.txt": {
+        "bytes": 825000,
+        "sha256": "b5e03a9f3ba536a748aab63a5194255cbfed286a58c9d44de3f742bcb4eacfda"
+      },
+      "features/top50pct.txt": {
+        "bytes": 2585231,
+        "sha256": "22ffdecce76eee8069d9729eaa191dc65bb786d2f28e50b66748e559e471a28b"
+      },
+      "features/full.txt": {
+        "bytes": 5170473,
+        "sha256": "f2f879f4195cebe7af811571aa457f937ab605fb537d29e28f552cc61ab38574"
+      },
+      "controls/generator.json": {
+        "bytes": 304,
+        "sha256": "dc7ef2e31403a7548227ba80853ac97cfb5532cf679655016476325ee6c0061c"
+      }
+    }
+  }
+}

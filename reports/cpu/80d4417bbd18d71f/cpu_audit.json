@@ -1,0 +1,149 @@
+{
+  "case_count": 33,
+  "control_marginals_verified_cpgs_per_split": 10000,
+  "control_split_seeds": {
+    "train": 94279,
+    "validation": 94280
+  },
+  "final_test_ids_found_in_cases": 0,
+  "folds": [
+    {
+      "age_strata": 5,
+      "eligible": 470043,
+      "fit_subjects": 306,
+      "fold": 1,
+      "folds": 3,
+      "held_subjects": 153,
+      "hidden_cells": 306000
+    },
+    {
+      "age_strata": 5,
+      "eligible": 470043,
+      "fit_subjects": 306,
+      "fold": 2,
+      "folds": 3,
+      "held_subjects": 153,
+      "hidden_cells": 306000
+    },
+    {
+      "age_strata": 5,
+      "eligible": 470043,
+      "fit_subjects": 306,
+      "fold": 3,
+      "folds": 3,
+      "held_subjects": 153,
+      "hidden_cells": 306000
+    },
+    {
+      "age_strata": 5,
+      "eligible": 470043,
+      "fit_subjects": 367,
+      "fold": 1,
+      "folds": 5,
+      "held_subjects": 92,
+      "hidden_cells": 184000
+    },
+    {
+      "age_strata": 5,
+      "eligible": 470043,
+      "fit_subjects": 367,
+      "fold": 2,
+      "folds": 5,
+      "held_subjects": 92,
+      "hidden_cells": 184000
+    },
+    {
+      "age_strata": 5,
+      "eligible": 470043,
+      "fit_subjects": 367,
+      "fold": 3,
+      "folds": 5,
+      "held_subjects": 92,
+      "hidden_cells": 184000
+    },
+    {
+      "age_strata": 5,
+      "eligible": 470043,
+      "fit_subjects": 367,
+      "fold": 4,
+      "folds": 5,
+      "held_subjects": 92,
+      "hidden_cells": 184000
+    },
+    {
+      "age_strata": 5,
+      "eligible": 470043,
+      "fit_subjects": 368,
+      "fold": 5,
+      "folds": 5,
+      "held_subjects": 91,
+      "hidden_cells": 182000
+    }
+  ],
+  "jobs_by_context": {
+    "confirm/knn/top10k": 5,
+    "confirm/knn/top75k": 5,
+    "confirm/mean/top10k": 5,
+    "confirm/mean/top75k": 5,
+    "confirm/regression/top10k": 5,
+    "confirm/regression/top75k": 5,
+    "confirm/svd/top10k": 5,
+    "confirm/svd/top75k": 5,
+    "controls/knn/top10k": 5,
+    "controls/mean/top10k": 5,
+    "controls/regression/top10k": 5,
+    "controls/svd/top10k": 5,
+    "screen/knn/full": 3,
+    "screen/knn/top10k": 3,
+    "screen/knn/top50pct": 3,
+    "screen/knn/top75k": 3,
+    "screen/mean/full": 3,
+    "screen/mean/top10k": 3,
+    "screen/mean/top50pct": 3,
+    "screen/mean/top75k": 3,
+    "screen/regression/full": 3,
+    "screen/regression/top10k": 3,
+    "screen/regression/top50pct": 3,
+    "screen/regression/top75k": 3,
+    "screen/svd/full": 3,
+    "screen/svd/top10k": 3,
+    "screen/svd/top50pct": 3,
+    "screen/svd/top75k": 3,
+    "sensitivity/knn/top10k": 15,
+    "sensitivity/mean/top10k": 15,
+    "sensitivity/regression/top10k": 15,
+    "sensitivity/svd/top10k": 15,
+    "tune/knn/top10k": 90,
+    "tune/knn/top75k": 90,
+    "tune/regression/top10k": 27,
+    "tune/regression/top75k": 27,
+    "tune/svd/top10k": 45,
+    "tune/svd/top75k": 45,
+    "validation/knn/top10k": 5,
+    "validation/knn/top75k": 5,
+    "validation/mean/top10k": 5,
+    "validation/mean/top75k": 5,
+    "validation/regression/top10k": 5,
+    "validation/regression/top75k": 5,
+    "validation/svd/top10k": 5,
+    "validation/svd/top75k": 5
+  },
+  "jobs_verified_by_stage": {
+    "confirm": 40,
+    "controls": 20,
+    "screen": 48,
+    "sensitivity": 60,
+    "tune": 324,
+    "validation": 40
+  },
+  "method_exports_verified": {
+    "knn": 41,
+    "mean": 38,
+    "regression": 41,
+    "svd": 41
+  },
+  "models_fitted_during_audit": 0,
+  "run_signature": "80d4417bbd18d71fe5e5ebed20c62affa8c60608ac77db7ae603d8f9f899ca06",
+  "status": "passed",
+  "validation_target_panel": "target10k"
+}

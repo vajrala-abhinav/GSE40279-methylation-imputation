@@ -1,0 +1,169 @@
+{
+  "files": {
+    "cv_fold_results.csv": {
+      "bytes": 30488,
+      "sha256": "2bd5ce1abacbc48c578a3851d1022edb015920599b866a8d0d96a8c201fe4fce"
+    },
+    "cv_summary.csv": {
+      "bytes": 11528,
+      "sha256": "7098da9a971fbe8305ebba4fc2d2ae67020ccb17cd427292cf234aa8308df947"
+    },
+    "experiment_summary.csv": {
+      "bytes": 14279,
+      "sha256": "f9ba55a3d320fcfd7d0143ffda43d1cd1701020db0e9a66f3592e9a6fc9abab3"
+    },
+    "featurewise_results.csv": {
+      "bytes": 53622713,
+      "sha256": "797e148d65d2c61574f26653644d0864971b34208c375ddaac55727d155df5e6"
+    },
+    "figures/cpg_r2.csv": {
+      "bytes": 1647,
+      "sha256": "07f0430512dbe7e7e65f0dc4abdfeec8d3f91578d48862ca0b0a47f69efd3d0a"
+    },
+    "figures/cpg_r2.pdf": {
+      "bytes": 13012,
+      "sha256": "13aea28f1592b0ea98db5306caf9898e75b1bb02bccd2352297d5fcf883d2988"
+    },
+    "figures/cpg_r2.png": {
+      "bytes": 60306,
+      "sha256": "12317e44d60cce2be586c4304e72f62371c225b9451ae0a5502198706d938ab2"
+    },
+    "figures/fold_performance.csv": {
+      "bytes": 4361,
+      "sha256": "c54d0d931c2f0bf9b86d64ffb44fce42cc51976f80bbde6bc6447c3a937468a7"
+    },
+    "figures/fold_performance.pdf": {
+      "bytes": 16292,
+      "sha256": "3504e844e5db02c3a2035f9bdf1e448843a05827fe9bc6eadb06613c7f01c1f3"
+    },
+    "figures/fold_performance.png": {
+      "bytes": 139938,
+      "sha256": "1268081b1350a1d2e27c4c9fe5b2ecc6694fbc5970ebbb62d5509fbf7b3e4e6d"
+    },
+    "figures/missingness.csv": {
+      "bytes": 364,
+      "sha256": "d9bdb9e87a6f60a2e53ad1c1f80dd36c14ac451b23fd44b0168100c635743377"
+    },
+    "figures/missingness.pdf": {
+      "bytes": 16651,
+      "sha256": "76b25316b490ca73b2d9ec2c0e74c1e0e8d057e54963534afd60e7afafdf247a"
+    },
+    "figures/missingness.png": {
+      "bytes": 89505,
+      "sha256": "a97f24ffd2bb7c4acbc0ec1c8218f4d71de793c2a120d06b066e1d3928c82fc7"
+    },
+    "figures/negative_control.csv": {
+      "bytes": 1425,
+      "sha256": "bfae41e196864cacd9302d4377f4f0b328ee20eb2aa410ef7d2a6947a216e83f"
+    },
+    "figures/negative_control.pdf": {
+      "bytes": 14378,
+      "sha256": "77f990dd922fcc4e6fb8466f62cca4ec71d87b5a63edfb8d7cacf7e76dab3b06"
+    },
+    "figures/negative_control.png": {
+      "bytes": 59353,
+      "sha256": "06f64c8b3444ef7b37361b10535fe540f0aa25ffbf0a044d99d225e7166e6b01"
+    },
+    "figures/relative_improvement.csv": {
+      "bytes": 2352,
+      "sha256": "1d2aa2196292d8273c62450ee9ffb8fac82627df34736a801aaf59b35fa3cbd7"
+    },
+    "figures/relative_improvement.pdf": {
+      "bytes": 15752,
+      "sha256": "bcd3b51a18e3bfc60ddd446949e2a7b6e9b72d5cd2e7f12ef38f96109411e7a0"
+    },
+    "figures/relative_improvement.png": {
+      "bytes": 97965,
+      "sha256": "59a2e36fabfc95a716a37dc259b88088b2f7a9e386a5fb16927e2bd2477836e9"
+    },
+    "figures/screening.csv": {
+      "bytes": 2361,
+      "sha256": "fbf90e2d000c09a2d87c179d55ed2aea817e56283c4d3c02a3e2ab31eb02d3cb"
+    },
+    "figures/screening.pdf": {
+      "bytes": 15654,
+      "sha256": "83f648d86b0ae6f825e6df533f64c11c6c55bd33d13a24558cd883485007f8f8"
+    },
+    "figures/screening.png": {
+      "bytes": 96068,
+      "sha256": "ad588abb96a434c44a0f4914ce4f04c1956fe0a8335f1be454ef94ad2ce4b3f9"
+    },
+    "figures/subject_rmse.csv": {
+      "bytes": 1678,
+      "sha256": "f3c9045a8ee19fb014d190f0d70721c27d20765f0940422b43eb0993bf46808e"
+    },
+    "figures/subject_rmse.pdf": {
+      "bytes": 15123,
+      "sha256": "455e6ecf919340eba6e8efd5121a10200b761ab5dd4a1803f108304bc160040d"
+    },
+    "figures/subject_rmse.png": {
+      "bytes": 53493,
+      "sha256": "dc4b5372bdf6da412ef469e775f3a7295274ece2a1f496e5957b3e9e8203dbfb"
+    },
+    "figures/true_vs_predicted.csv": {
+      "bytes": 36829,
+      "sha256": "dfabe3a64f7fa5ceb837dbda52d43a542e69314612c1723d0a65245d1132e9d9"
+    },
+    "figures/true_vs_predicted.pdf": {
+      "bytes": 60826,
+      "sha256": "a8b93e71defa76146587a5adeaddf5e58f54269c4aaef857b7608d3eaa9fc0b2"
+    },
+    "figures/true_vs_predicted.png": {
+      "bytes": 84814,
+      "sha256": "c9e9117fa3befa089245753e97dd47911266c2819d1c4ede93acec310b9af0a2"
+    },
+    "figures/tuning.csv": {
+      "bytes": 203,
+      "sha256": "0d1dee6a934ace8813c676b4a49fbce6e73da48e263a97fdf5a670b8245e7503"
+    },
+    "figures/tuning.pdf": {
+      "bytes": 17179,
+      "sha256": "779c2847ddacbe19d11ebe9b770abaecd060001aab964571814b5947e03d31d8"
+    },
+    "figures/tuning.png": {
+      "bytes": 96621,
+      "sha256": "ef470e17f2c078d0238a2ac32bc2b6eb37dc555b5d613afe4d59cb947cf2a65a"
+    },
+    "missingness_sensitivity.csv": {
+      "bytes": 2352,
+      "sha256": "8d937b560e9a15bbbe061ca8dab77049b06f2dfdd9ff36274ceac691fffc3e6c"
+    },
+    "oof_archive_index.csv": {
+      "bytes": 30488,
+      "sha256": "2bd5ce1abacbc48c578a3851d1022edb015920599b866a8d0d96a8c201fe4fce"
+    },
+    "oof_predictions.parquet": {
+      "bytes": 48609294,
+      "sha256": "bf7fc93dae29ec901efa1f5cd07cec267aa978e7bfb9d87b35e08b9b765bfb11"
+    },
+    "report.md": {
+      "bytes": 2232,
+      "sha256": "b5a4571f333308dbfc08dfe562cc189bf5aaa537e372d43e8b57e0656e99e84a"
+    },
+    "screening_results.csv": {
+      "bytes": 2361,
+      "sha256": "c91fd00cc90440752a87e106b826fc3b5ee20164fdb726319f3ecab33c2d60c8"
+    },
+    "selected_model_config.json": {
+      "bytes": 2562,
+      "sha256": "2bd8520f2f299998cc1aa143de93c0b623baeb1b2e12bde851edc2c8960c85be"
+    },
+    "shuffled_control_results.csv": {
+      "bytes": 1425,
+      "sha256": "bfae41e196864cacd9302d4377f4f0b328ee20eb2aa410ef7d2a6947a216e83f"
+    },
+    "subjectwise_results.csv": {
+      "bytes": 1531308,
+      "sha256": "4643a93119ef8b9358c0d8e54e564a603cf3a36443269368c5873e6c70c8c5bb"
+    },
+    "tuning_results.csv": {
+      "bytes": 8755,
+      "sha256": "3dcba8ce2d272dd06ec7a7e4507161c629dad6e35f8e415932d405ab1143ff27"
+    },
+    "validation_predictions.csv.gz": {
+      "bytes": 126826434,
+      "sha256": "be118cfa5010764df7184b01f71f4333ec204d1d9e5ae4e10ed9b36c37613b34"
+    }
+  },
+  "fingerprint": "030a33d57251be03f65a2e6cd274ba0325d04b2a6396b644b17b9ec6e255de5c"
+}
