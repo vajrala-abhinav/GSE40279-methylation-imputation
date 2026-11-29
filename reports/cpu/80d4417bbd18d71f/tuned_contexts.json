@@ -1,0 +1,14 @@
+{
+  "knn": [
+    "top75k",
+    "top10k"
+  ],
+  "regression": [
+    "top75k",
+    "top10k"
+  ],
+  "svd": [
+    "top75k",
+    "top10k"
+  ]
+}

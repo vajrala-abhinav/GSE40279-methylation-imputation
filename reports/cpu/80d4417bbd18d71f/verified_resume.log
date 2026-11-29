@@ -1,0 +1,12 @@
+Verified official data, 459/99/98 subjects, and frozen masks/context hashes
+CPU outputs: /workspace/GSE40279-data/model_outputs/cpu/80d4417bbd18d71f
+tune top75k fold 1: 54 candidate jobs addressed
+tune top75k fold 2: 54 candidate jobs addressed
+tune top75k fold 3: 54 candidate jobs addressed
+tune top10k fold 1: 54 candidate jobs addressed
+tune top10k fold 2: 54 candidate jobs addressed
+tune top10k fold 3: 54 candidate jobs addressed
+reports mean: verified existing exports
+reports knn: verified existing exports
+reports svd: verified existing exports
+reports regression: verified existing exports

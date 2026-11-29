@@ -1,0 +1,132 @@
+{
+  "configurations": {
+    "controlled75k": {
+      "context": "top75k",
+      "min_rmse": 0.15026924696724334,
+      "one_se_capped_indifference": true,
+      "params": {
+        "dimensions": 20,
+        "k": 40,
+        "metric": "euclidean",
+        "representation": "pca",
+        "weighting": "distance"
+      },
+      "rmse": 0.15026924696724334
+    },
+    "optimized": {
+      "context": "top10k",
+      "min_rmse": 0.15026924696724334,
+      "one_se_capped_indifference": true,
+      "params": {
+        "dimensions": 20,
+        "k": 40,
+        "metric": "euclidean",
+        "representation": "pca",
+        "weighting": "distance"
+      },
+      "rmse": 0.1502873466944384
+    }
+  },
+  "description": "Neighbors are exclusively fitted training subjects. Raw distances are normalized Euclidean distances on observed query CpGs. PCA distances use training-mean-centered projections with missing query contributions set to zero. The grid varies k, PCA dimension, Euclidean/cosine distance where applicable, and uniform/inverse-distance weights.",
+  "masks": {
+    "primary_rate": 0.2,
+    "rates": [
+      0.1,
+      0.2,
+      0.25,
+      0.5
+    ],
+    "seeds": [
+      40279,
+      40280,
+      40281,
+      40282,
+      40283
+    ]
+  },
+  "method": "knn",
+  "prediction_clipping": [
+    0,
+    1
+  ],
+  "settings": {
+    "age_quantiles": 5,
+    "bootstrap_repetitions": 1000,
+    "confirm_folds": 5,
+    "fold_mask_seed": 81740279,
+    "fold_seed": 61740279,
+    "max_indifference_fraction": 0.0025,
+    "paired_bootstrap_seed": 123415,
+    "screen": {
+      "knn": {
+        "dimensions": 20,
+        "k": 10,
+        "metric": "euclidean",
+        "representation": "pca",
+        "weighting": "distance"
+      },
+      "mean": {},
+      "regression": {
+        "alpha": 0.1,
+        "dimensions": 20
+      },
+      "svd": {
+        "alpha": 0.03,
+        "rank": 20
+      }
+    },
+    "screen_folds": 3,
+    "threads": 4,
+    "tuning": {
+      "knn": {
+        "k": [
+          3,
+          5,
+          10,
+          20,
+          40
+        ],
+        "pca_dimensions": [
+          10,
+          20,
+          50
+        ],
+        "pca_metrics": [
+          "euclidean",
+          "cosine"
+        ],
+        "weights": [
+          "uniform",
+          "distance"
+        ]
+      },
+      "regression": {
+        "alphas": [
+          0.01,
+          0.1,
+          1.0
+        ],
+        "dimensions": [
+          10,
+          20,
+          50
+        ]
+      },
+      "svd": {
+        "alphas": [
+          0.001,
+          0.03,
+          0.3
+        ],
+        "ranks": [
+          5,
+          10,
+          20,
+          50,
+          100
+        ]
+      }
+    }
+  },
+  "target_panel": "top10k, selected within fold for CV and from all training for validation"
+}

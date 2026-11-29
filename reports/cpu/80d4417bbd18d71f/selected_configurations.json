@@ -1,0 +1,90 @@
+{
+  "knn": {
+    "controlled75k": {
+      "context": "top75k",
+      "min_rmse": 0.15026924696724334,
+      "one_se_capped_indifference": true,
+      "params": {
+        "dimensions": 20,
+        "k": 40,
+        "metric": "euclidean",
+        "representation": "pca",
+        "weighting": "distance"
+      },
+      "rmse": 0.15026924696724334
+    },
+    "optimized": {
+      "context": "top10k",
+      "min_rmse": 0.15026924696724334,
+      "one_se_capped_indifference": true,
+      "params": {
+        "dimensions": 20,
+        "k": 40,
+        "metric": "euclidean",
+        "representation": "pca",
+        "weighting": "distance"
+      },
+      "rmse": 0.1502873466944384
+    }
+  },
+  "mean": {
+    "controlled75k": {
+      "context": "top75k",
+      "min_rmse": 0.15525622654883378,
+      "one_se_capped_indifference": true,
+      "params": {},
+      "rmse": 0.15525622654883378
+    },
+    "optimized": {
+      "context": "top10k",
+      "min_rmse": 0.15525622654883378,
+      "one_se_capped_indifference": true,
+      "params": {},
+      "rmse": 0.15525622654883378
+    }
+  },
+  "regression": {
+    "controlled75k": {
+      "context": "top75k",
+      "min_rmse": 0.14761980501613536,
+      "one_se_capped_indifference": true,
+      "params": {
+        "alpha": 0.1,
+        "dimensions": 50
+      },
+      "rmse": 0.14762866100872868
+    },
+    "optimized": {
+      "context": "top10k",
+      "min_rmse": 0.14748056695624231,
+      "one_se_capped_indifference": true,
+      "params": {
+        "alpha": 0.01,
+        "dimensions": 50
+      },
+      "rmse": 0.14748056695624231
+    }
+  },
+  "svd": {
+    "controlled75k": {
+      "context": "top75k",
+      "min_rmse": 0.14721527974984472,
+      "one_se_capped_indifference": true,
+      "params": {
+        "alpha": 0.03,
+        "rank": 100
+      },
+      "rmse": 0.14721527974984472
+    },
+    "optimized": {
+      "context": "top10k",
+      "min_rmse": 0.14721527974984472,
+      "one_se_capped_indifference": true,
+      "params": {
+        "alpha": 0.03,
+        "rank": 50
+      },
+      "rmse": 0.1472348726120676
+    }
+  }
+}

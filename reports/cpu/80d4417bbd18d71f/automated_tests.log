@@ -1,0 +1,115 @@
+test_age_balanced_folds_partition_only_training_subjects (test_cpu_models.CPUIntegrity.test_age_balanced_folds_partition_only_training_subjects) ... ok
+test_changing_masked_truth_cannot_change_any_method_prediction (test_cpu_models.CPUIntegrity.test_changing_masked_truth_cannot_change_any_method_prediction) ... ok
+test_control_is_reproducible_and_partition_specific (test_cpu_models.CPUIntegrity.test_control_is_reproducible_and_partition_specific) ... ok
+test_fold_specific_ranking_uses_only_fold_fit_observations (test_cpu_models.CPUIntegrity.test_fold_specific_ranking_uses_only_fold_fit_observations) ... ok
+test_knn_uses_only_training_references_and_observed_query_features (test_cpu_models.CPUIntegrity.test_knn_uses_only_training_references_and_observed_query_features) ... ok
+test_masks_are_reproducible_and_exclude_natural_missingness (test_cpu_models.CPUIntegrity.test_masks_are_reproducible_and_exclude_natural_missingness) ... ok
+test_metrics_and_paired_subject_uncertainty (test_cpu_models.CPUIntegrity.test_metrics_and_paired_subject_uncertainty) ... ok
+test_regularized_regression_removes_its_entire_outcome_group (test_cpu_models.CPUIntegrity.test_regularized_regression_removes_its_entire_outcome_group) ... ok
+test_svd_matches_observed_only_ridge_equations_and_training_basis (test_cpu_models.CPUIntegrity.test_svd_matches_observed_only_ridge_equations_and_training_basis) ... ok
+/workspace/GSE40279-methylation-imputation/.venv/lib/python3.12/site-packages/matplotlib/_fontconfig_pattern.py:64: PyparsingDeprecationWarning: 'oneOf' deprecated - use 'one_of'
+  prop = Group((name + Suppress("=") + comma_separated(value)) | oneOf(_CONSTANTS))
+/workspace/GSE40279-methylation-imputation/.venv/lib/python3.12/site-packages/matplotlib/_fontconfig_pattern.py:85: PyparsingDeprecationWarning: 'parseString' deprecated - use 'parse_string'
+  parse = parser.parseString(pattern)
+/workspace/GSE40279-methylation-imputation/.venv/lib/python3.12/site-packages/matplotlib/_fontconfig_pattern.py:89: PyparsingDeprecationWarning: 'resetCache' deprecated - use 'reset_cache'
+  parser.resetCache()
+/workspace/GSE40279-methylation-imputation/.venv/lib/python3.12/site-packages/matplotlib/_mathtext.py:45: PyparsingDeprecationWarning: 'enablePackrat' deprecated - use 'enable_packrat'
+  ParserElement.enablePackrat()
+In /workspace/GSE40279-methylation-imputation/.venv/lib/python3.12/site-packages/matplotlib/mpl-data/stylelib/classic.mplstyle: 'parseString' deprecated - use 'parse_string'
+In /workspace/GSE40279-methylation-imputation/.venv/lib/python3.12/site-packages/matplotlib/mpl-data/stylelib/classic.mplstyle: 'resetCache' deprecated - use 'reset_cache'
+master: building
+Inspected synthetic_average_beta.txt.gz: {'delimiter': 'tab', 'id_header': 'ID_REF', 'sample_columns': 80, 'first_probe_id': 'cg00000000', 'data_rows': 64}
+splits: building
+features: building
+masks: building
+controls: building
+qc: building
+/workspace/GSE40279-methylation-imputation/.venv/lib/python3.12/site-packages/matplotlib/_fontconfig_pattern.py:85: PyparsingDeprecationWarning: 'parseString' deprecated - use 'parse_string'
+  parse = parser.parseString(pattern)
+/workspace/GSE40279-methylation-imputation/.venv/lib/python3.12/site-packages/matplotlib/_fontconfig_pattern.py:89: PyparsingDeprecationWarning: 'resetCache' deprecated - use 'reset_cache'
+  parser.resetCache()
+/workspace/GSE40279-methylation-imputation/.venv/lib/python3.12/site-packages/matplotlib/_mathtext.py:2010: PyparsingDeprecationWarning: 'oneOf' deprecated - use 'one_of'
+  p.space          = oneOf(self._space_widths)("space")
+/workspace/GSE40279-methylation-imputation/.venv/lib/python3.12/site-packages/matplotlib/_mathtext.py:2012: PyparsingDeprecationWarning: 'oneOf' deprecated - use 'one_of'
+  p.style_literal  = oneOf(
+/workspace/GSE40279-methylation-imputation/.venv/lib/python3.12/site-packages/matplotlib/_mathtext.py:2020: PyparsingDeprecationWarning: 'leaveWhitespace' deprecated - use 'leave_whitespace'
+  )("sym").leaveWhitespace()
+/workspace/GSE40279-methylation-imputation/.venv/lib/python3.12/site-packages/matplotlib/_mathtext.py:2024: PyparsingDeprecationWarning: 'oneOf' deprecated - use 'one_of'
+  p.start_group    = Optional(r"\math" + oneOf(self._fontnames)("font")) + "{"
+/workspace/GSE40279-methylation-imputation/.venv/lib/python3.12/site-packages/matplotlib/_mathtext.py:2027: PyparsingDeprecationWarning: 'oneOf' deprecated - use 'one_of'
+  p.delim          = oneOf(self._delims)
+/workspace/GSE40279-methylation-imputation/.venv/lib/python3.12/site-packages/matplotlib/_mathtext.py:1984: PyparsingDeprecationWarning: 'setName' deprecated - use 'set_name'
+  val.setName(key)
+/workspace/GSE40279-methylation-imputation/.venv/lib/python3.12/site-packages/matplotlib/_mathtext.py:1987: PyparsingDeprecationWarning: 'setParseAction' deprecated - use 'set_parse_action'
+  val.setParseAction(getattr(self, key))
+/workspace/GSE40279-methylation-imputation/.venv/lib/python3.12/site-packages/matplotlib/_mathtext.py:1748: PyparsingDeprecationWarning: 'setParseAction' deprecated - use 'set_parse_action'
+  return Empty().setParseAction(raise_error)
+/workspace/GSE40279-methylation-imputation/.venv/lib/python3.12/site-packages/matplotlib/_mathtext.py:2088: PyparsingDeprecationWarning: 'endQuoteChar' argument is deprecated, use 'end_quote_char'
+  p.text = cmd(r"\text", QuotedString('{', '\\', endQuoteChar="}"))
+/workspace/GSE40279-methylation-imputation/.venv/lib/python3.12/site-packages/matplotlib/_mathtext.py:2097: PyparsingDeprecationWarning: 'oneOf' deprecated - use 'one_of'
+  + OneOrMore(oneOf(["_", "^"]) - p.placeable)("subsuper")
+/workspace/GSE40279-methylation-imputation/.venv/lib/python3.12/site-packages/matplotlib/_mathtext.py:2146: PyparsingDeprecationWarning: 'unquoteResults' argument is deprecated, use 'unquote_results'
+  p.math_string   = QuotedString('$', '\\', unquoteResults=False)
+/workspace/GSE40279-methylation-imputation/.venv/lib/python3.12/site-packages/matplotlib/_mathtext.py:2147: PyparsingDeprecationWarning: 'leaveWhitespace' deprecated - use 'leave_whitespace'
+  p.non_math      = Regex(r"(?:(?:\\[$])|[^$])*").leaveWhitespace()
+/workspace/GSE40279-methylation-imputation/.venv/lib/python3.12/site-packages/matplotlib/_mathtext.py:2170: PyparsingDeprecationWarning: 'parseString' deprecated - use 'parse_string'
+  result = self._expression.parseString(s)
+/workspace/GSE40279-methylation-imputation/.venv/lib/python3.12/site-packages/matplotlib/_mathtext.py:2197: PyparsingDeprecationWarning: 'parseString' deprecated - use 'parse_string'
+  return self._math_expression.parseString(toks[0][1:-1], parseAll=True)
+/workspace/GSE40279-methylation-imputation/.venv/lib/python3.12/site-packages/pyparsing/util.py:466: PyparsingDeprecationWarning: 'parseAll' argument is deprecated, use 'parse_all'
+  return fn(self, *args, **kwargs)
+/workspace/GSE40279-methylation-imputation/.venv/lib/python3.12/site-packages/matplotlib/_mathtext.py:2178: PyparsingDeprecationWarning: 'resetCache' deprecated - use 'reset_cache'
+  ParserElement.resetCache()
+/workspace/GSE40279-methylation-imputation/.venv/lib/python3.12/site-packages/matplotlib/_mathtext.py:2170: PyparsingDeprecationWarning: 'parseString' deprecated - use 'parse_string'
+  result = self._expression.parseString(s)
+/workspace/GSE40279-methylation-imputation/.venv/lib/python3.12/site-packages/matplotlib/_mathtext.py:2197: PyparsingDeprecationWarning: 'parseString' deprecated - use 'parse_string'
+  return self._math_expression.parseString(toks[0][1:-1], parseAll=True)
+/workspace/GSE40279-methylation-imputation/.venv/lib/python3.12/site-packages/pyparsing/util.py:466: PyparsingDeprecationWarning: 'parseAll' argument is deprecated, use 'parse_all'
+  return fn(self, *args, **kwargs)
+/workspace/GSE40279-methylation-imputation/.venv/lib/python3.12/site-packages/matplotlib/_mathtext.py:2178: PyparsingDeprecationWarning: 'resetCache' deprecated - use 'reset_cache'
+  ParserElement.resetCache()
+/workspace/GSE40279-methylation-imputation/.venv/lib/python3.12/site-packages/matplotlib/_mathtext.py:2170: PyparsingDeprecationWarning: 'parseString' deprecated - use 'parse_string'
+  result = self._expression.parseString(s)
+/workspace/GSE40279-methylation-imputation/.venv/lib/python3.12/site-packages/matplotlib/_mathtext.py:2197: PyparsingDeprecationWarning: 'parseString' deprecated - use 'parse_string'
+  return self._math_expression.parseString(toks[0][1:-1], parseAll=True)
+/workspace/GSE40279-methylation-imputation/.venv/lib/python3.12/site-packages/pyparsing/util.py:466: PyparsingDeprecationWarning: 'parseAll' argument is deprecated, use 'parse_all'
+  return fn(self, *args, **kwargs)
+/workspace/GSE40279-methylation-imputation/.venv/lib/python3.12/site-packages/matplotlib/_mathtext.py:2178: PyparsingDeprecationWarning: 'resetCache' deprecated - use 'reset_cache'
+  ParserElement.resetCache()
+test_beta_validity_and_natural_missingness (test_data_integrity.DatasetIntegrity.test_beta_validity_and_natural_missingness) ... Inspected bad.csv: {'delimiter': 'comma', 'id_header': None, 'sample_columns': 80, 'first_probe_id': 'cg00000000', 'data_rows': 1}
+Inspected bad.csv: {'delimiter': 'comma', 'id_header': None, 'sample_columns': 80, 'first_probe_id': 'cg00000000', 'data_rows': 1}
+Inspected bad.csv: {'delimiter': 'comma', 'id_header': None, 'sample_columns': 80, 'first_probe_id': 'cg00000000', 'data_rows': 2}
+ok
+test_exact_nesting (test_data_integrity.DatasetIntegrity.test_exact_nesting) ... ok
+test_mask_reproducibility_and_truth_alignment (test_data_integrity.DatasetIntegrity.test_mask_reproducibility_and_truth_alignment) ... ok
+test_metadata_and_disjoint_subject_splits (test_data_integrity.DatasetIntegrity.test_metadata_and_disjoint_subject_splits) ... ok
+test_negative_control_marginals_and_context_pairing (test_data_integrity.DatasetIntegrity.test_negative_control_marginals_and_context_pairing) ... ok
+test_reject_incomplete_duplicate_and_ambiguous_metadata (test_data_integrity.DatasetIntegrity.test_reject_incomplete_duplicate_and_ambiguous_metadata) ... ok
+test_report_integrity_and_restart (test_data_integrity.DatasetIntegrity.test_report_integrity_and_restart) ... master: verified existing artifacts
+splits: verified existing artifacts
+features: verified existing artifacts
+masks: verified existing artifacts
+controls: verified existing artifacts
+qc: verified existing artifacts
+master: verified existing artifacts
+splits: verified existing artifacts
+features: verified existing artifacts
+masks: building
+controls: verified existing artifacts
+qc: verified existing artifacts
+ok
+test_subject_alignment_and_orientation (test_data_integrity.DatasetIntegrity.test_subject_alignment_and_orientation) ... ok
+test_training_only_ranking (test_data_integrity.DatasetIntegrity.test_training_only_ranking) ... ok
+test_acquires_byte_exact_originals_once_and_detects_corruption (test_geo_download.GeoDownloadTests.test_acquires_byte_exact_originals_once_and_detects_corruption) ... Downloading https://ftp.ncbi.nlm.nih.gov/geo/series/GSE40nnn/GSE40279/suppl/GSE40279_average_beta.txt.gz
+Downloading https://ftp.ncbi.nlm.nih.gov/geo/series/GSE40nnn/GSE40279/matrix/GSE40279_series_matrix.txt.gz
+ok
+test_partial_download_is_not_accepted (test_geo_download.GeoDownloadTests.test_partial_download_is_not_accepted) ... Downloading https://ftp.ncbi.nlm.nih.gov/geo/series/GSE40nnn/GSE40279/suppl/GSE40279_average_beta.txt.gz
+ok
+test_rejects_ambiguous_listing (test_geo_download.GeoDownloadTests.test_rejects_ambiguous_listing) ... ok
+test_unrequested_partial_response_is_not_accepted (test_geo_download.GeoDownloadTests.test_unrequested_partial_response_is_not_accepted) ... Downloading https://ftp.ncbi.nlm.nih.gov/geo/series/GSE40nnn/GSE40279/suppl/GSE40279_average_beta.txt.gz
+ok
+
+----------------------------------------------------------------------
+Ran 22 tests in 3.302s
+
+OK
