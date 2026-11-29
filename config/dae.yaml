@@ -1,0 +1,26 @@
+seed: 91240279
+cv:
+  folds: 3
+  fold_seed: 61740279
+  mask_seed: 81740279
+  age_quantiles: 5
+  inner_fraction: 0.15
+  min_epochs: 8
+  max_epochs: 45
+  patience: 8
+  min_delta: 0.00005
+training:
+  batch_size: 24
+  learning_rate: 0.001
+  checkpoint_every: 5
+  context_corruption_probability: 0.20
+  corruption_rates: [0.10, 0.20, 0.25, 0.50]
+architectures:
+  top10k:
+    - {name: compact, hidden: 32, bottleneck: 12, dropout: 0.15, weight_decay: 0.001}
+    - {name: alternative, hidden: 40, bottleneck: 20, dropout: 0.25, weight_decay: 0.003}
+  top75k:
+    - {name: compact, hidden: 32, bottleneck: 12, dropout: 0.15, weight_decay: 0.001}
+    - {name: alternative, hidden: 40, bottleneck: 20, dropout: 0.25, weight_decay: 0.003}
+paired_bootstrap_seed: 123415
+bootstrap_repetitions: 1000
