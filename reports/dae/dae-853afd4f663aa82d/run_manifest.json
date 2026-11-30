@@ -1,0 +1,96 @@
+{
+  "code": {
+    "src/dae/data.py": "7911c9972080dc943a3b6243dba841f845140515a33bbfd69c377d01ab7cea48",
+    "src/dae/model.py": "7a4ec3a8067b7a4efd0bdc33614c91ac5172b6146f3aaee3214166198a63a99c",
+    "src/dae/report.py": "bdeb5d7a0709f90c0720f449846450ac019261907e0840c318c12866ea27429d",
+    "src/dae/restore.py": "655dd40f2f195c8bbc1849285d40389d0486b5e378f347909fd0089f00f4f299",
+    "src/dae/run.py": "54a8700ba37c9cb7d1ddd89d0360b56294cfbf0d28ed473a9ef1cb91feadef92",
+    "src/data/controls.py": "1bea62912a141f8c5516b0476483c7665f5d3fa0e3b51c254eebf9837c7e7d6f",
+    "src/evaluation/bootstrap.py": "1e5d036ea29b4759395b6e4cf16f9ae572b997d4231b3c724c50d8ce249571f3",
+    "src/evaluation/metrics.py": "3d94627ca0b99038f7c82e8a7ff71127bc725827dc7dad8478e5470729cadcf2",
+    "src/experiments/design.py": "86d47a0a2f2a530ca97c8db79658a24192dc969ad081b9b3aea5c8cbd57f115b",
+    "src/experiments/reporting.py": "d65212112cc69019c85d95075faef7536c6341128fd4d450d90d2d5cde36be90",
+    "src/experiments/runner.py": "33098a388f046768aa64de3e18127560dc6cbe9da5a41b9b4dca8525ff29d7a8"
+  },
+  "config": {
+    "architectures": {
+      "top10k": [
+        {
+          "bottleneck": 12,
+          "dropout": 0.15,
+          "hidden": 32,
+          "name": "compact",
+          "weight_decay": 0.001
+        },
+        {
+          "bottleneck": 20,
+          "dropout": 0.25,
+          "hidden": 40,
+          "name": "alternative",
+          "weight_decay": 0.003
+        }
+      ],
+      "top75k": [
+        {
+          "bottleneck": 12,
+          "dropout": 0.15,
+          "hidden": 32,
+          "name": "compact",
+          "weight_decay": 0.001
+        },
+        {
+          "bottleneck": 20,
+          "dropout": 0.25,
+          "hidden": 40,
+          "name": "alternative",
+          "weight_decay": 0.003
+        }
+      ]
+    },
+    "bootstrap_repetitions": 1000,
+    "cv": {
+      "age_quantiles": 5,
+      "fold_seed": 61740279,
+      "folds": 3,
+      "inner_fraction": 0.15,
+      "mask_seed": 81740279,
+      "max_epochs": 45,
+      "min_delta": 5e-05,
+      "min_epochs": 8,
+      "patience": 8
+    },
+    "paired_bootstrap_seed": 123415,
+    "seed": 91240279,
+    "training": {
+      "batch_size": 24,
+      "checkpoint_every": 5,
+      "context_corruption_probability": 0.2,
+      "corruption_rates": [
+        0.1,
+        0.2,
+        0.25,
+        0.5
+      ],
+      "learning_rate": 0.001
+    }
+  },
+  "cuda": "13.0",
+  "data": "19404f43c01c15917e02d079b4f8928045c349af5d0c01ce56e82283bff16494",
+  "device": "cuda",
+  "gpu": "Tesla T4",
+  "gpu_types": [
+    "Tesla T4"
+  ],
+  "roles": {
+    "cv": "frozen training cohort, outer-fold selection and inner training-only stopping",
+    "final_test": "locked and absent from export",
+    "predictors": "methylation only",
+    "validation": "frozen independent validation"
+  },
+  "signature": "853afd4f663aa82d42dd402bfbbf3e599a29ef232f917ec62accb78c69484093",
+  "software": {
+    "numpy": "2.2.6",
+    "pandas": "2.2.3",
+    "torch": "2.14.1+cu130"
+  }
+}

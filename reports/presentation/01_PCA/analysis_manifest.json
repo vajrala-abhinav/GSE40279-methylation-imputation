@@ -1,0 +1,80 @@
+{
+  "accession": "GSE40279",
+  "block_cpgs": 8192,
+  "dataset_manifest": {
+    "bytes": 23984,
+    "sha256": "096a5590f25ccafa10ffd266e09cb5e06535cc58e4b35f4d71bfad5fbccb88d6"
+  },
+  "frozen_inputs": {
+    "controls/generator.json": {
+      "bytes": 304,
+      "sha256": "dc7ef2e31403a7548227ba80853ac97cfb5532cf679655016476325ee6c0061c"
+    },
+    "features/definitions.json": {
+      "bytes": 397,
+      "sha256": "3de96441f54dd7da1e0750ded2f62bfd140915e69455594d0df54885675045d9"
+    },
+    "features/full.txt": {
+      "bytes": 5170473,
+      "sha256": "f2f879f4195cebe7af811571aa457f937ab605fb537d29e28f552cc61ab38574"
+    },
+    "features/top10k.txt": {
+      "bytes": 110000,
+      "sha256": "420b6124f44b035ff1fd16709211f0b8c2ef49beb5709e56e818c2848ee7d4d7"
+    },
+    "features/top50pct.txt": {
+      "bytes": 2585231,
+      "sha256": "22ffdecce76eee8069d9729eaa191dc65bb786d2f28e50b66748e559e471a28b"
+    },
+    "features/top75k.txt": {
+      "bytes": 825000,
+      "sha256": "b5e03a9f3ba536a748aab63a5194255cbfed286a58c9d44de3f742bcb4eacfda"
+    },
+    "features/training_ranking.csv": {
+      "bytes": 31542157,
+      "sha256": "fba1b0a753f82102f40cbcf9e35a3fe2407a70c547ae3036dbb5cd9d6e94f407"
+    },
+    "metadata/splits.csv": {
+      "bytes": 34053,
+      "sha256": "af68400787326cb427cb63e0054bf65cf60bfe96b4c780bf27edd7864dfbe72b"
+    },
+    "processed/probe_ids.txt": {
+      "bytes": 5214669,
+      "sha256": "6843b65dbbea6be74717344d1f2034ec6f3e1c0ae0148ac0148997bcebc431a0"
+    },
+    "processed/sample_ids.txt": {
+      "bytes": 6560,
+      "sha256": "de6cb0640cf93baf5a91491d5a9f62f0cd5b0de687b91cf11c36ce917915464b"
+    }
+  },
+  "packages": {
+    "matplotlib": "3.10.3",
+    "numpy": "2.2.6",
+    "pandas": "2.2.3",
+    "scipy": "1.15.3"
+  },
+  "pca": "float64 covariance on centered beta values; cumulative subject Gram; full eigenspectrum",
+  "pca_sign_rule": "largest-magnitude training score is oriented positive",
+  "shuffle_seed": 94279,
+  "split": "train",
+  "tables": {
+    "age_pc_correlations.csv": {
+      "bytes": 1274,
+      "sha256": "dfbad184bfec8d1df47e8e8fc92fc2501eea6ac4ee85e6ec00e1d5d42a8cebac"
+    },
+    "explained_variance.csv": {
+      "bytes": 314562,
+      "sha256": "3cb642e96c7247cca99ba467ef96fd3395609678033f1d96d0cc75636ff3d137"
+    },
+    "pc_scores.csv": {
+      "bytes": 208999,
+      "sha256": "d4ff69ff2ea3e52a0c32f8c61919356f9af40090eab3a099ddd4b744a219a031"
+    },
+    "variance_summary.csv": {
+      "bytes": 1484,
+      "sha256": "ca2dbcbbcffbb737408df552e71b93a8356bf42465fc207ddf35156585597fe7"
+    }
+  },
+  "training_subjects": 459,
+  "validation_or_test_profiles_used": false
+}
