@@ -17,3 +17,16 @@ The **independent validation** plots use the same top-10k targets across methods
 [All rates, controls, and metrics](tables/validation_all_conditions.csv) · [All pairwise validation contrasts](tables/paired_validation_all.csv) · [Compatibility audit](AUDIT.md) · [Presentation hub](../README.md)
 
 Method colors for slides are gray for the mean (`#626A73`), blue for KNN (`#1766A5`), green for SVD (`#188052`), orange for ridge (`#BB550C`), and purple for DAE (`#7645A5`).
+
+
+## Final held-out test
+
+The final test scores 98 reserved subjects at 20% with five shared masks. Each comparison predicts the same top-10k CpGs.
+
+| Comparison | PNG | PDF | Data |
+| --- | --- | --- | --- |
+| Held-out RMSE | [PNG](figures/final_test_rmse.png) | [PDF](figures/final_test_rmse.pdf) | [CSV](tables/final_test_comparison.csv) |
+| Held-out reduction versus mean | [PNG](figures/final_test_improvement.png) | [PDF](figures/final_test_improvement.pdf) | [CSV](tables/final_test_comparison.csv) |
+| Held-out paired differences | [PNG](figures/final_test_paired.png) | [PDF](figures/final_test_paired.pdf) | [Plotted CSV](tables/final_test_plotted_pairs.csv) |
+
+[All paired contrasts](tables/final_test_paired_comparisons.csv) · [Paired context differences](tables/final_test_context_differences.csv) · [Per-seed metrics](tables/final_test_by_seed.csv) · [Frozen protocol](tables/final_test_protocol.json) · [Completion and mask hashes](tables/final_test_completion.json)

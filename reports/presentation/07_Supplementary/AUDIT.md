@@ -1,6 +1,6 @@
 # Source and compatibility audit
 
-The source CPU run is `reports/cpu/80d4417bbd18d71f/`. The 45 supplied DAE files were verified and imported byte for byte under `reports/dae/dae-853afd4f663aa82d/`. The independent PCA source is the existing `01_PCA/` report. The presentation uses archived outputs and does not refit or retune models. [Machine-readable audit](audit.json)
+The source CPU run is `reports/cpu/80d4417bbd18d71f/`. The 45 supplied DAE files were verified and imported byte for byte under `reports/dae/dae-853afd4f663aa82d/`. The independent PCA source is the existing `01_PCA/` report. The validation presentation uses archived outputs. The final test uses CPU refits on training data with the same frozen settings and the supplied fitted DAE weights. [Machine-readable audit](audit.json)
 
 | Item | Verified |
 | --- | --- |
@@ -14,11 +14,13 @@ The source CPU run is `reports/cpu/80d4417bbd18d71f/`. The 45 supplied DAE files
 
 **Scope differences.** Five-fold confirmation belongs to the CPU runs. DAE architecture selection used three outer folds and an inner stopping split, followed by independent validation. Only the CPU methods screened the half and full contexts. The common missingness and shuffled plots show the optimized 10k comparisons. The 75k DAE robustness rows remain in the all-conditions CSV for their own context. Coefficients and architectures are selected per context, so the paired context difference describes two frozen configurations.
 
-## Final-test status
 
-The dataset is available, and the CPU completion record and DAE run manifest both show that final-test scoring had not run. The required normal-fit weights are missing from the ZIP and workspace. Retrieve these files from the completed Colab run in Drive, with each sibling `fit.json` for provenance:
+## Final-test completion
 
-- `GSE40279-DAE/results/dae-853afd4f663aa82d/training/normal/top10k/model.pt`
-- `GSE40279-DAE/results/dae-853afd4f663aa82d/training/normal/top75k/model.pt`
+The final protocol was committed at `bddd08f` before opening test profiles. It fixed the 98-subject IDs and top-10k target list, the five seeds 50279–50283, 20% artificial missingness, both feature contexts, the archived model settings and checkpoint hashes, and a paired 1,000-draw subject bootstrap. The same observed target coordinates were hidden for every method in both contexts.
 
-The complete protocol uses the 98 reserved subjects, five shared 20% masks, the frozen top-10k targets, the same two contexts, and paired bootstrap intervals. This handoff contains independent validation only. Keep the weights and prediction archives outside Git. [Validation comparisons](tables/validation_all_conditions.csv)
+The normal-data DAE checkpoints were supplied with their fit records. Both passed byte count and SHA-256 verification, ordered CpG and architecture checks, and strict state dictionary loading. The checkpoint seed, 20-epoch loss histories, and stored means matched the archived refits and the original training cohort. DAE predictions used fixed weights on CPU. The CPU methods were refitted on the original 459 training records. All model fitting and settings were fixed before test values were accessed.
+
+An independent check verified the original matrix checksum, recreated the exact five mask coordinates without refitting, recovered all 50 per-seed score rows from the saved predictions and verified all 20 model-pair intervals. Raw predictions, score sufficient statistics, mask truth and weights are in the external data root.
+
+The subject-bootstrap intervals condition on the fitted models and evaluated cohort. They do not quantify training or between-cohort uncertainty. The DAE used CPU inference for test and GPU inference in the prior run. [Frozen protocol](tables/final_test_protocol.json) · [Final-test metrics](tables/final_test_comparison.csv) · [Completion record](tables/final_test_completion.json)

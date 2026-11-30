@@ -21,9 +21,69 @@
     "oof_predictions.parquet",
     "validation_predictions.csv.gz"
   ],
-  "final_test_evaluated": false,
-  "missing_normal_dae_checkpoints": [
-    "training/normal/top10k/model.pt",
-    "training/normal/top75k/model.pt"
-  ]
+  "final_test_evaluated": true,
+  "final_test": {
+    "protocol_commit": "bddd08f",
+    "subjects": 98,
+    "mask_rate": 0.2,
+    "mask_seeds": [
+      50279,
+      50280,
+      50281,
+      50282,
+      50283
+    ],
+    "checkpoint_verification": {
+      "top10k": {
+        "architecture": {
+          "bottleneck": 20,
+          "dropout": 0.25,
+          "hidden": 40,
+          "name": "alternative",
+          "weight_decay": 0.003
+        },
+        "archived_epoch_history_matches": true,
+        "checkpoint": {
+          "bytes": 1851167,
+          "sha256": "3049e7d0ecaab36a427e8223a154374df12689a1a745aa2920fa35efe6f898af"
+        },
+        "epochs": 20,
+        "fit_json": {
+          "bytes": 2310,
+          "sha256": "ea77055ff9ed8f35551cc5b1944fa9a16c0dbfa3bde5b94b1336948b206e9688"
+        },
+        "frozen_training_means_match": true,
+        "ordered_cpg_ids_sha256": "420b6124f44b035ff1fd16709211f0b8c2ef49beb5709e56e818c2848ee7d4d7",
+        "seed": 91240279
+      },
+      "top75k": {
+        "architecture": {
+          "bottleneck": 20,
+          "dropout": 0.25,
+          "hidden": 40,
+          "name": "alternative",
+          "weight_decay": 0.003
+        },
+        "archived_epoch_history_matches": true,
+        "checkpoint": {
+          "bytes": 13811295,
+          "sha256": "46ac3852f1f4b48c0502bcccd2fa60d37939facc2745c18159e44eb3c8441cdf"
+        },
+        "epochs": 20,
+        "fit_json": {
+          "bytes": 2317,
+          "sha256": "355e5d2f73d9a30b00df8de717c99bec3f173e1f634b84a927ae23c1e4936ca6"
+        },
+        "frozen_training_means_match": true,
+        "ordered_cpg_ids_sha256": "b5e03a9f3ba536a748aab63a5194255cbfed286a58c9d44de3f742bcb4eacfda",
+        "seed": 91240279
+      }
+    },
+    "cpu_fitting_partition": "459 training subjects",
+    "model_selection_used_test": false,
+    "dae_retrained": false,
+    "score_jobs": 50,
+    "verified_against_saved_predictions": true,
+    "original_matrix_sha256_verified": true
+  }
 }
