@@ -1,0 +1,265 @@
+{
+  "accession": "GSE40279",
+  "bootstrap": {
+    "interval": "two-sided percentile 95%",
+    "repetitions": 1000,
+    "seed": 123415
+  },
+  "checkpoint_verification": {
+    "top10k": {
+      "architecture": {
+        "bottleneck": 20,
+        "dropout": 0.25,
+        "hidden": 40,
+        "name": "alternative",
+        "weight_decay": 0.003
+      },
+      "archived_epoch_history_matches": true,
+      "checkpoint": {
+        "bytes": 1851167,
+        "sha256": "3049e7d0ecaab36a427e8223a154374df12689a1a745aa2920fa35efe6f898af"
+      },
+      "epochs": 20,
+      "fit_json": {
+        "bytes": 2310,
+        "sha256": "ea77055ff9ed8f35551cc5b1944fa9a16c0dbfa3bde5b94b1336948b206e9688"
+      },
+      "frozen_training_means_match": true,
+      "ordered_cpg_ids_sha256": "420b6124f44b035ff1fd16709211f0b8c2ef49beb5709e56e818c2848ee7d4d7",
+      "seed": 91240279
+    },
+    "top75k": {
+      "architecture": {
+        "bottleneck": 20,
+        "dropout": 0.25,
+        "hidden": 40,
+        "name": "alternative",
+        "weight_decay": 0.003
+      },
+      "archived_epoch_history_matches": true,
+      "checkpoint": {
+        "bytes": 13811295,
+        "sha256": "46ac3852f1f4b48c0502bcccd2fa60d37939facc2745c18159e44eb3c8441cdf"
+      },
+      "epochs": 20,
+      "fit_json": {
+        "bytes": 2317,
+        "sha256": "355e5d2f73d9a30b00df8de717c99bec3f173e1f634b84a927ae23c1e4936ca6"
+      },
+      "frozen_training_means_match": true,
+      "ordered_cpg_ids_sha256": "b5e03a9f3ba536a748aab63a5194255cbfed286a58c9d44de3f742bcb4eacfda",
+      "seed": 91240279
+    }
+  },
+  "code": {
+    "scripts/run_final_eval.py": {
+      "bytes": 21921,
+      "sha256": "84916e08f1ccfab4c0d066a38f991faefce87fe8270a3c38c655a5ccc0febf15"
+    },
+    "src/dae/model.py": {
+      "bytes": 7991,
+      "sha256": "7a4ec3a8067b7a4efd0bdc33614c91ac5172b6146f3aaee3214166198a63a99c"
+    },
+    "src/evaluation/bootstrap.py": {
+      "bytes": 773,
+      "sha256": "1e5d036ea29b4759395b6e4cf16f9ae572b997d4231b3c724c50d8ce249571f3"
+    },
+    "src/evaluation/metrics.py": {
+      "bytes": 2030,
+      "sha256": "3d94627ca0b99038f7c82e8a7ff71127bc725827dc7dad8478e5470729cadcf2"
+    },
+    "src/experiments/design.py": {
+      "bytes": 8830,
+      "sha256": "86d47a0a2f2a530ca97c8db79658a24192dc969ad081b9b3aea5c8cbd57f115b"
+    },
+    "src/experiments/fit.py": {
+      "bytes": 3647,
+      "sha256": "ac12ffb7aed785a7fae961d6150119ae421215d38eddbb73467a11aac552f97e"
+    },
+    "src/methods/baseline.py": {
+      "bytes": 524,
+      "sha256": "842fc8555be78072b2af4bbfbc82913ca3b257d1160ee242eda2390c09843438"
+    },
+    "src/methods/knn.py": {
+      "bytes": 1793,
+      "sha256": "be2efa979f56f041a4bc682a89c6ac32567bf6c3ec3fcc42181a40ea0711a15b"
+    },
+    "src/methods/regression.py": {
+      "bytes": 1704,
+      "sha256": "0092111650ea762428aae3a7992b2e61065adce692031b54705cba674e73c9f6"
+    },
+    "src/methods/svd.py": {
+      "bytes": 2131,
+      "sha256": "b6cf2bfafab4cd57651fd8bf4d970129823db7fe96e63a665a91c2b6db36f815"
+    }
+  },
+  "cpu_run": "80d4417bbd18d71f",
+  "dae_run": "dae-853afd4f663aa82d",
+  "dae_signature": "853afd4f663aa82d42dd402bfbbf3e599a29ef232f917ec62accb78c69484093",
+  "dataset_manifest": {
+    "bytes": 23984,
+    "sha256": "096a5590f25ccafa10ffd266e09cb5e06535cc58e4b35f4d71bfad5fbccb88d6"
+  },
+  "evaluation": "Held-out test",
+  "feature_axes_sha256": {
+    "top10k": "420b6124f44b035ff1fd16709211f0b8c2ef49beb5709e56e818c2848ee7d4d7",
+    "top75k": "b5e03a9f3ba536a748aab63a5194255cbfed286a58c9d44de3f742bcb4eacfda"
+  },
+  "feature_counts": {
+    "top10k": 10000,
+    "top75k": 75000
+  },
+  "inference_device": "CPU",
+  "mask_algorithm": "MaskCase.create; PCG64 draws without replacement from observed target cells, sorted row-major",
+  "mask_rate": 0.2,
+  "mask_seeds": [
+    50279,
+    50280,
+    50281,
+    50282,
+    50283
+  ],
+  "masked_cells_per_seed": 196000,
+  "pooling": "Pooled over all five seeds; paired subject bootstrap keeps each subject's masks together",
+  "prediction_clip": [
+    0,
+    1
+  ],
+  "selected_settings": {
+    "controlled75k": {
+      "dae": {
+        "context": "top75k",
+        "fold_epochs": [
+          20,
+          20,
+          20
+        ],
+        "params": {
+          "bottleneck": 20,
+          "dropout": 0.25,
+          "hidden": 40,
+          "name": "alternative",
+          "weight_decay": 0.003
+        },
+        "refit_epochs": 20,
+        "rmse": 0.15002233673758927
+      },
+      "knn": {
+        "context": "top75k",
+        "min_rmse": 0.15026924696724334,
+        "one_se_capped_indifference": true,
+        "params": {
+          "dimensions": 20,
+          "k": 40,
+          "metric": "euclidean",
+          "representation": "pca",
+          "weighting": "distance"
+        },
+        "rmse": 0.15026924696724334
+      },
+      "mean": {
+        "context": "top75k",
+        "min_rmse": 0.15525622654883378,
+        "one_se_capped_indifference": true,
+        "params": {},
+        "rmse": 0.15525622654883378
+      },
+      "regression": {
+        "context": "top75k",
+        "min_rmse": 0.14761980501613536,
+        "one_se_capped_indifference": true,
+        "params": {
+          "alpha": 0.1,
+          "dimensions": 50
+        },
+        "rmse": 0.14762866100872868
+      },
+      "svd": {
+        "context": "top75k",
+        "min_rmse": 0.14721527974984472,
+        "one_se_capped_indifference": true,
+        "params": {
+          "alpha": 0.03,
+          "rank": 100
+        },
+        "rmse": 0.14721527974984472
+      }
+    },
+    "optimized": {
+      "dae": {
+        "context": "top10k",
+        "fold_epochs": [
+          15,
+          28,
+          20
+        ],
+        "params": {
+          "bottleneck": 20,
+          "dropout": 0.25,
+          "hidden": 40,
+          "name": "alternative",
+          "weight_decay": 0.003
+        },
+        "refit_epochs": 20,
+        "rmse": 0.14994076972087977
+      },
+      "knn": {
+        "context": "top10k",
+        "min_rmse": 0.15026924696724334,
+        "one_se_capped_indifference": true,
+        "params": {
+          "dimensions": 20,
+          "k": 40,
+          "metric": "euclidean",
+          "representation": "pca",
+          "weighting": "distance"
+        },
+        "rmse": 0.1502873466944384
+      },
+      "mean": {
+        "context": "top10k",
+        "min_rmse": 0.15525622654883378,
+        "one_se_capped_indifference": true,
+        "params": {},
+        "rmse": 0.15525622654883378
+      },
+      "regression": {
+        "context": "top10k",
+        "min_rmse": 0.14748056695624231,
+        "one_se_capped_indifference": true,
+        "params": {
+          "alpha": 0.01,
+          "dimensions": 50
+        },
+        "rmse": 0.14748056695624231
+      },
+      "svd": {
+        "context": "top10k",
+        "min_rmse": 0.14721527974984472,
+        "one_se_capped_indifference": true,
+        "params": {
+          "alpha": 0.03,
+          "rank": 50
+        },
+        "rmse": 0.1472348726120676
+      }
+    }
+  },
+  "split_file": {
+    "bytes": 34053,
+    "sha256": "af68400787326cb427cb63e0054bf65cf60bfe96b4c780bf27edd7864dfbe72b"
+  },
+  "subject_axes_sha256": {
+    "test": "ffacab40106b630b882082614fdfa8d2212c979f0d79d94f9d2e57492977e6ed",
+    "train": "dfe46f175745266d70f4a79f8ecc562195223823e99dc82eb4a702073f000ab7"
+  },
+  "target_count": 10000,
+  "target_ids_sha256": "420b6124f44b035ff1fd16709211f0b8c2ef49beb5709e56e818c2848ee7d4d7",
+  "target_panel": "target10k",
+  "test_subjects": 98,
+  "train_subjects": 459,
+  "versions": {
+    "numpy": "2.2.6",
+    "torch": "2.7.1+cpu"
+  }
+}
