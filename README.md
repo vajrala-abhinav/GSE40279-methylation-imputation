@@ -83,4 +83,4 @@ The [CPU handoff](docs/CPU_HANDOFF.md) links the preserved summary tables, figur
 
 ## Train the denoising autoencoder in Colab
 
-The [Colab notebook](notebooks/GSE40279_DAE_Colab.ipynb) runs the 10k and 75k denoising autoencoders with the same 10k targets and shared validation masks. The [Colab setup and methods guide](docs/DAE_COLAB.md) covers exporting train/validation data, uploading it to Drive, and resuming a GPU run.
+The [Colab notebook](notebooks/GSE40279_DAE_Colab.ipynb) runs the 10k and 75k denoising autoencoders with the same 10k targets and shared validation masks. The [Colab setup and methods guide](docs/DAE_COLAB.md) covers preparing the data from GEO directly in Colab or with GitHub Desktop, and resuming a GPU run.

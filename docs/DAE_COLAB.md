@@ -1,20 +1,25 @@
 # Google Colab denoising autoencoder
 
-## Prepare the two files for Drive
+## Start in Colab without a prepared dataset
 
-Use a machine with the prepared external `GSE40279-data` directory. The export utility writes one ZIP containing the frozen train and validation profiles and 20 shared validation masks. The 10k profiles are the first 10,000 columns of the 75k profiles. Ordered IDs and age/sex metadata accompany each split. Age and sex stay outside model inputs. Age is used to reproduce the previously frozen outer fold assignments. The package includes the union of extra **training-only** CpGs needed to reproduce individual fold rankings. It contains only the train and validation partitions.
+1. Sign in to GitHub. If the repository is private, [download the `colab-dae` source ZIP](https://github.com/vajrala-abhinav/GSE40279-methylation-imputation/archive/refs/heads/colab-dae.zip) and put it in **My Drive → GSE40279-DAE** as `GSE40279-DAE-Code.zip`. The notebook can clone a publicly accessible branch directly.
+2. Open [the notebook](https://colab.research.google.com/github/vajrala-abhinav/GSE40279-methylation-imputation/blob/colab-dae/notebooks/GSE40279_DAE_Colab.ipynb). If that link needs GitHub permission, download the notebook from the branch in your browser and upload it in Colab.
+3. Run through the **Prepare and verify data** cell and grant Drive access. If the data ZIP is missing, this cell streams the public GEO supplement and creates `My Drive/GSE40279-DAE/GSE40279-DAE-Colab.zip`. The source download is approximately 1.22 GB. The final ZIP is approximately 162 MB and is reused in later sessions.
+4. Select a GPU runtime and run all cells to train. Dependencies are installed into a separate environment that reuses Colab's CUDA-enabled PyTorch. The notebook runs a synthetic GPU check first.
 
-From the checkout on Windows:
+The small repository recipe stores frozen train/validation IDs, ordered CpGs, fold maps, masks, and checksums. Preparation verifies the public GEO source checksum and every output payload against the reference manifest. It parses beta values only at train/validation coordinates and does not retain the original matrix. Supplemental CV columns are read only for the training cohort. Age and sex are recovered for the exported subjects from the GEO series header.
+
+## Create the ZIP locally with GitHub Desktop
+
+Fetch and pull the `colab-dae` branch in GitHub Desktop. Open PowerShell in the checkout and run:
 
 ```powershell
-.\.venv\Scripts\python.exe scripts/export_dae_colab.py --zip ..\GSE40279-DAE-Colab.zip
+py -3.12 -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+.\.venv\Scripts\python.exe scripts/export_dae_colab.py --from-geo --zip ..\GSE40279-DAE-Colab.zip
 ```
 
-Use `.venv/bin/python` on Linux. The exporter accepts `--data-root` or `METHYLATION_DATA_ROOT`. Upload the resulting ZIP to **My Drive → GSE40279-DAE**. The completed cloud export is also staged as `/workspace/shared/downloads/GSE40279-dae/GSE40279-DAE-Colab.zip`. The notebook reads from your authorized Drive. A cloud-to-Drive copy requires an authorized transfer route.
-
-For a private repository, sign in to GitHub and download the `colab-dae` branch as a ZIP. Rename that small source ZIP to `GSE40279-DAE-Code.zip` and put it next to the data export. The notebook can alternatively clone the branch when the Colab runtime has unauthenticated read access. Credentials stay in the GitHub and Drive sign-in flows.
-
-Open [the notebook](../notebooks/GSE40279_DAE_Colab.ipynb) in Colab, select a GPU runtime, and run all cells. It validates the export and runs a small synthetic GPU check before training. Code dependencies are installed into a separate environment that reuses Colab's CUDA-enabled PyTorch.
+This writes the data ZIP one folder above the checkout. Upload it to **My Drive → GSE40279-DAE** to reuse it in Colab. If you already have a prepared external `GSE40279-data` directory, omit `--from-geo` or point the command at that folder with `--data-root`. Use `.venv/bin/python` on Linux. Either route produces the same verified training/validation payloads.
 
 ## Methods
 
@@ -38,6 +43,8 @@ The Codex check runs the same training and evaluation logic with synthetic data.
 
 The Codex export contains 459 training subjects, 99 validation subjects, and 6,373 supplemental training-only CpGs. All three 75k fold rankings and the held-out fold target IDs, coordinates, and truth matched the archived CPU cases exactly. All 20 validation mask files and their manifests matched the source bytes.
 
-The 161,722,081-byte data ZIP has SHA-256 `3dec2bd91b6d30d366f2a099862519c75741dd5cf013d2959a45581efbc5dadd`. The real GPU run is pending execution in a user-authorized Colab session.
+The original 161,722,081-byte cloud ZIP has SHA-256 `3dec2bd91b6d30d366f2a099862519c75741dd5cf013d2959a45581efbc5dadd`. The real GPU run is pending execution in a user-authorized Colab session.
 
 All 26 automated tests passed in Codex Cloud, including four DAE tests. The synthetic end-to-end run covered both contexts, architecture selection, validation, sensitivity, shuffled controls, and all report formats. A simulated interruption resumed with identical learned weights and loss history in the CPU smoke test.
+
+The GEO-only rebuild was run without a prepared dataset. All 52 member files matched the original export byte for byte. All 28 tests passed after the update. The outer ZIP checksum can vary with ZIP metadata. The notebook verifies the member hashes.
