@@ -80,3 +80,7 @@ For individual steps, use `--stage verify`, `baseline`, `screen`, `tune`, `confi
 See [CPU methods](docs/CPU_METHODS.md) and the [real-data execution report](docs/CPU_EXECUTION.md) for the paired design, selected configurations, numerical results, and artifact layout.
 
 The [CPU handoff](docs/CPU_HANDOFF.md) links the preserved summary tables, figures, manifests, and audit, and documents how to restore the external data and prediction archives.
+
+## Train the denoising autoencoder in Colab
+
+The [Colab notebook](notebooks/GSE40279_DAE_Colab.ipynb) runs the 10k and 75k denoising autoencoders with the same 10k targets and shared validation masks. The [Colab setup and methods guide](docs/DAE_COLAB.md) covers exporting train/validation data, uploading it to Drive, and resuming a GPU run.
