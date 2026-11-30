@@ -20,4 +20,6 @@ CPU fitting completed before the test matrix was opened. No settings were select
 
 [RMSE figure](final_test_rmse.pdf) · [Improvement figure](final_test_improvement.pdf) · [Paired differences](final_test_paired.pdf)
 
-From the repo root, `.venv/bin/python scripts/run_final_eval.py --freeze --checkpoint-dir <normal checkpoint directory>` validates and defines the protocol. Run the matching `--evaluate` action only before the held-out evaluation has been completed. The completed-run guard prevents reopening the scored test through this command. Per-cell predictions, paired mask truth, and subject/CpG sufficient statistics were saved under the external data root at `model_outputs/final_test/frozen_20pct/`.
+The protocol preserves the SHA-256 of the exact evaluation code used for this completed run. The archived script is available at the preregistration commit. Per-cell predictions, paired mask truth, and subject/CpG sufficient statistics were saved under the external data root at `model_outputs/final_test/frozen_20pct/`. [Archived evaluation script](https://github.com/vajrala-abhinav/GSE40279-methylation-imputation/blob/bddd08f/scripts/run_final_eval.py)
+
+[Supplementary comparisons](../README.md) · [Presentation hub](../../README.md)

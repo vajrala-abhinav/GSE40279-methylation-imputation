@@ -23,4 +23,4 @@ The normal-data DAE checkpoints were supplied with their fit records. Both passe
 
 An independent check verified the original matrix checksum, recreated the exact five mask coordinates without refitting, recovered all 50 per-seed score rows from the saved predictions and verified all 20 model-pair intervals. Raw predictions, score sufficient statistics, mask truth and weights are in the external data root.
 
-The subject-bootstrap intervals condition on the fitted models and evaluated cohort. They do not quantify training or between-cohort uncertainty. The DAE used CPU inference for test and GPU inference in the prior run. [Frozen protocol](tables/final_test_protocol.json) · [Final-test metrics](tables/final_test_comparison.csv) · [Completion record](tables/final_test_completion.json)
+The subject-bootstrap intervals condition on the fitted models and evaluated cohort. They do not quantify training or between-cohort uncertainty. The DAE used CPU inference for test and GPU inference in the prior run. [Frozen protocol](final_test/protocol.json) · [Final-test metrics](final_test/comparison.csv) · [Completion record](final_test/completion.json)

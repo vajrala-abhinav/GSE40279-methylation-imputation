@@ -21,12 +21,12 @@ Method colors for slides are gray for the mean (`#626A73`), blue for KNN (`#1766
 
 ## Final held-out test
 
-The final test scores 98 reserved subjects at 20% with five shared masks. Each comparison predicts the same top-10k CpGs.
+The final test scores 98 reserved subjects at 20% with five shared masks. Each comparison predicts the same top-10k CpGs. [Final-test report](final_test/README.md)
 
 | Comparison | PNG | PDF | Data |
 | --- | --- | --- | --- |
-| Held-out RMSE | [PNG](figures/final_test_rmse.png) | [PDF](figures/final_test_rmse.pdf) | [CSV](tables/final_test_comparison.csv) |
-| Held-out reduction versus mean | [PNG](figures/final_test_improvement.png) | [PDF](figures/final_test_improvement.pdf) | [CSV](tables/final_test_comparison.csv) |
-| Held-out paired differences | [PNG](figures/final_test_paired.png) | [PDF](figures/final_test_paired.pdf) | [Plotted CSV](tables/final_test_plotted_pairs.csv) |
+| Held-out RMSE | [PNG](final_test/final_test_rmse.png) | [PDF](final_test/final_test_rmse.pdf) | [CSV](final_test/comparison.csv) |
+| Held-out reduction versus mean | [PNG](final_test/final_test_improvement.png) | [PDF](final_test/final_test_improvement.pdf) | [CSV](final_test/comparison.csv) |
+| Held-out paired differences | [PNG](final_test/final_test_paired.png) | [PDF](final_test/final_test_paired.pdf) | [Plotted CSV](final_test/plotted_paired_comparisons.csv) |
 
-[All paired contrasts](tables/final_test_paired_comparisons.csv) · [Paired context differences](tables/final_test_context_differences.csv) · [Per-seed metrics](tables/final_test_by_seed.csv) · [Frozen protocol](tables/final_test_protocol.json) · [Completion and mask hashes](tables/final_test_completion.json)
+[All paired contrasts](final_test/paired_comparisons.csv) · [Paired context differences](final_test/context_differences.csv) · [Per-seed metrics](final_test/results_by_seed.csv) · [Frozen protocol](final_test/protocol.json) · [Completion and mask hashes](final_test/completion.json)

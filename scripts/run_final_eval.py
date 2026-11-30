@@ -24,7 +24,7 @@ from src.experiments.fit import FittedContext, Query
 
 CPU = ROOT / "reports" / "cpu" / "80d4417bbd18d71f"
 DAE = ROOT / "reports" / "dae" / "dae-853afd4f663aa82d"
-REPORT = ROOT / "reports" / "final_test" / "frozen_20pct"
+REPORT = ROOT / "reports" / "presentation" / "07_Supplementary" / "final_test"
 METHODS = ("mean", "knn", "svd", "regression", "dae")
 LABELS = dict(zip(METHODS, ("Training mean", "PCA-KNN", "Inductive SVD", "PC ridge", "DAE"), strict=True))
 COLORS = dict(zip(METHODS, ("#626A73", "#1766A5", "#188052", "#BB550C", "#7645A5"), strict=True))

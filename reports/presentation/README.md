@@ -16,4 +16,6 @@ Explain the shared protocol once in the introduction. The central comparison use
 
 **Headline.** Original methylation profiles concentrate more variance in their leading PCs than independently shuffled profiles, while hundreds of PCs still contribute materially. The larger context gives little additional predictive gain for the evaluated configurations. SVD had the lowest observed RMSE in both contexts on independent validation and the final held-out test, with PC ridge close behind.
 
-[Final held-out metrics](07_Supplementary/tables/final_test_comparison.csv) · [All comparison plots and CSVs](07_Supplementary/README.md) · [Compatibility audit and final-test status](07_Supplementary/AUDIT.md)
+[Final held-out evaluation](07_Supplementary/final_test/README.md) · [All comparison plots and CSVs](07_Supplementary/README.md) · [Compatibility audit and final-test status](07_Supplementary/AUDIT.md)
+
+[Download the presentation ZIP](https://github.com/vajrala-abhinav/GSE40279-methylation-imputation/blob/main/reports/presentation/presentation-handoff.zip?raw=true)
