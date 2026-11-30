@@ -1,0 +1,36 @@
+{
+  "controlled75k": {
+    "context": "top75k",
+    "fold_epochs": [
+      20,
+      20,
+      20
+    ],
+    "params": {
+      "bottleneck": 20,
+      "dropout": 0.25,
+      "hidden": 40,
+      "name": "alternative",
+      "weight_decay": 0.003
+    },
+    "refit_epochs": 20,
+    "rmse": 0.15002233673758927
+  },
+  "optimized": {
+    "context": "top10k",
+    "fold_epochs": [
+      15,
+      28,
+      20
+    ],
+    "params": {
+      "bottleneck": 20,
+      "dropout": 0.25,
+      "hidden": 40,
+      "name": "alternative",
+      "weight_decay": 0.003
+    },
+    "refit_epochs": 20,
+    "rmse": 0.14994076972087977
+  }
+}

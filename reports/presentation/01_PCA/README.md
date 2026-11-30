@@ -2,6 +2,17 @@
 
 **Presentation takeaway.** Methylation profiles have strong leading linear structure that largely disappears when individual CpGs are shuffled. Much of the variance is still distributed across a long tail. In the full eligible context, the first 10 PCs explain **29.86%** of the original variance versus **2.61%** after shuffling, and the original data take **354 PCs** to reach 90%.
 
+
+**Slide 1** shows how shuffling changes the spectrum and how much variance remains in the tail.
+
+![Original versus shuffled cumulative explained variance](figures/05_original_vs_shuffled.png)
+
+**Slide 2** uses age as an exploratory overlay on the fitted score space.
+
+![PC1 and PC2 scores colored by age](figures/03_scores_by_age.png)
+
+[Methods](METHODS.md) · [Results](RESULTS.md) · [Three-minute speaking notes](SPEAKING_NOTES.md) · [Presentation hub](../README.md)
+
 ## Research question and method
 
 How much of the variation across subjects can a small number of linear directions represent? How does that change when we disrupt the alignment between CpGs within each subject?

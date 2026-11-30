@@ -1,0 +1,29 @@
+{
+  "cpu_run": "80d4417bbd18d71f",
+  "dae_run": "dae-853afd4f663aa82d",
+  "dae_zip": {
+    "bytes": 1101143,
+    "sha256": "f062381ddba5373f080843f1a21e6a7a13823e164963cb6dac415763161c3b7a"
+  },
+  "dae_run_signature": "853afd4f663aa82d42dd402bfbbf3e599a29ef232f917ec62accb78c69484093",
+  "masks_verified": 20,
+  "validation_subjects": 99,
+  "target_panel": "target10k",
+  "train_subjects": 459,
+  "reserved_test_subjects": 98,
+  "dataset_match": true,
+  "metrics_code_match": true,
+  "cv_threefold_subjects_and_seed_match": true,
+  "paired_pooled_rmse_verified": true,
+  "imported_files": 45,
+  "report_members_absent_from_zip": [
+    "featurewise_results.csv",
+    "oof_predictions.parquet",
+    "validation_predictions.csv.gz"
+  ],
+  "final_test_evaluated": false,
+  "missing_normal_dae_checkpoints": [
+    "training/normal/top10k/model.pt",
+    "training/normal/top75k/model.pt"
+  ]
+}
